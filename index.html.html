@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABON IKAN BIRU NUSANTARA — Cita Rasa Laut Nusantara, Alami dan Nutrisi Setiap Saat</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#051526',
+                            900: '#0A2540', // Deep Ocean Navy utama
+                            800: '#10365C',
+                            700: '#164B7E',
+                            100: '#E2EDF8',
+                            50: '#F3F8FD',
+                        },
+                        amber: {
+                            600: '#B45309',
+                            500: '#D97706', // Nusantara Spice Gold
+                            400: '#F59E0B',
+                            300: '#FCD34D',
+                            100: '#FEF3C7',
+                            50: '#FFFBEB',
+                        },
+                        sand: '#FAF8F5',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF8F5;
+            color: #1E293B;
+            overflow-x: hidden;
+        }
+        .hero-bg {
+            background: radial-gradient(circle at 80% 20%, #164B7E 0%, #0A2540 55%, #051526 100%);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #D97706 0%, #F59E0B 100%);
+        }
+        .gold-text {
+            background: linear-gradient(135deg, #F59E0B 0%, #FCD34D 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @keyframes floatProduct {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(1deg); }
+        }
+        .animate-product {
+            animation: floatProduct 5.5s ease-in-out infinite;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94A3B8;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- TOP PROMO BAR -->
+    <div class="bg-navy-950 text-amber-300 text-xs sm:text-sm py-2.5 px-4 text-center font-semibold tracking-wide border-b border-white/10">
+        ✨ PROMO PAKET KELUARGA: Hemat hingga Rp 5.000 untuk Pembelian Paket Bundling • 100% Tanpa Pengawet Sintetis!
+    </div>
+
+    <!-- STICKY NAVBAR -->
+    <header id="navbar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-2xl bg-navy-900 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform border border-amber-400/30">
+                        <svg class="w-6 h-6 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/>
+                            <path d="M18 12v.5"/>
+                            <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86"/>
+                            <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-sm sm:text-base font-extrabold tracking-tight text-navy-900 leading-none">ABON IKAN BIRU</span>
+                        <span class="block text-[11px] font-extrabold tracking-[0.2em] text-amber-600 mt-1">NUSANTARA</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                    <a href="#keunggulan" class="hover:text-navy-900 transition-colors">Keunggulan</a>
+                    <a href="#katalog" class="hover:text-navy-900 transition-colors">Varian & Paket Hemat</a>
+                    <a href="#nutrisi" class="hover:text-navy-900 transition-colors">Daya Simpan & Nutrisi</a>
+                    <a href="#proses" class="hover:text-navy-900 transition-colors">Proses Alami</a>
+                    <a href="#testimoni" class="hover:text-navy-900 transition-colors">Testimoni & FAQ</a>
+                </nav>
+
+                <!-- Cart Trigger & Mobile Button -->
+                <div class="flex items-center gap-3">
+                    <button type="button" onclick="toggleCartDrawer(true)" class="relative inline-flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-2xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-bold shadow-md transition-all">
+                        <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                        <span class="hidden sm:inline">Keranjang</span>
+                        <span id="header-cart-count" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-extrabold rounded-full bg-amber-500 text-navy-950">1</span>
+                    </button>
+
+                    <button id="mobile-menu-btn" aria-label="Menu Navigasi" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+            <a href="#keunggulan" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-navy-50 hover:text-navy-900">Keunggulan Utama</a>
+            <a href="#katalog" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-navy-50 hover:text-navy-900">Varian Rasa & Paket Bundling</a>
+            <a href="#nutrisi" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-navy-50 hover:text-navy-900">Uji Daya Simpan & Nutrisi</a>
+            <a href="#proses" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-navy-50 hover:text-navy-900">Proses Slow Cooking Alami</a>
+            <a href="#testimoni" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-navy-50 hover:text-navy-900">Testimoni & FAQ</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative hero-bg text-white pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden">
+        <!-- Subtle Wave Pattern Overlay -->
+        <div class="absolute inset-0 opacity-[0.07] pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="ocean-waves" width="120" height="24" patternUnits="userSpaceOnUse">
+                        <path d="M0 12 Q 30 0, 60 12 T 120 12" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#ocean-waves)"/>
+            </svg>
+        </div>
+        <div class="absolute top-10 right-10 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-20 -left-20 w-96 h-96 bg-sky-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Left Copywriting -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-amber-400/30 backdrop-blur-sm text-amber-300 text-xs sm:text-sm font-bold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                        100% FILLET IKAN TONGKOL SEGAR • BEBAS PENGAWET SINTETIS
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight">
+                        ABON IKAN BIRU <span class="gold-text">NUSANTARA</span>
+                    </h1>
+
+                    <p class="font-serif italic text-xl sm:text-2xl text-amber-300/95">
+                        “Cita Rasa Laut Nusantara, Alami dan Nutrisi Setiap Saat”
+                    </p>
+
+                    <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Sajian lauk praktis berprotein tinggi dari <strong>fillet ikan tongkol pilihan (<em>Euthynnus affinis</em>)</strong> yang dipadukan dengan rempah autentik Nusantara. Dimasak melalui teknik <em>slow cooking</em> & penyangraian bertahap sehingga menghasilkan serat abon renyah yang awet alami hingga 1,5 tahun tanpa bahan kimia.
+                    </p>
+
+                    <!-- Primary & Secondary CTA -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#katalog" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl gold-gradient hover:opacity-95 text-navy-950 font-extrabold text-base shadow-xl shadow-amber-500/25 transition-all transform hover:-translate-y-0.5">
+                            <span>Pilih Varian & Pesan</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                        <a href="#nutrisi" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/25 text-white font-bold text-base backdrop-blur-sm transition-all">
+                            <span>Rahasia Awet 18 Bulan</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 sm:gap-8 pt-6 border-t border-white/15 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">6 Bulan</p>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Tahan di Suhu Ruang</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">1,5 Tahun</p>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Tahan di Dalam Kulkas</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">0%</p>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Pengawet & Pewarna</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Product Showcase Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md animate-product">
+                        <div class="relative rounded-[2rem] bg-gradient-to-b from-white/15 to-white/5 p-6 sm:p-8 border border-white/25 backdrop-blur-md shadow-2xl">
+                            
+                            <!-- Floating Freshness Tag -->
+                            <div class="absolute -top-4 -right-3 gold-gradient text-navy-950 text-xs font-extrabold px-4 py-2 rounded-2xl shadow-lg rotate-3 border-2 border-white">
+                                KEMASAN CUP 100 GRAM
+                            </div>
+
+                            <!-- Detailed SVG Illustration of Cup Packaging + Golden Tongkol Floss -->
+                            <div class="flex justify-center py-2">
+                                <svg viewBox="0 0 340 320" class="w-72 h-72 sm:w-80 sm:h-80 drop-shadow-2xl" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Shadow -->
+                                    <ellipse cx="170" cy="295" rx="95" ry="13" fill="#030D17" opacity="0.55"/>
+
+                                    <!-- Decorative Spice Leaves & Chili Behind Cup -->
+                                    <path d="M55 245 C30 220 40 190 70 205 C65 225 60 235 55 245 Z" fill="#15803D"/>
+                                    <path d="M285 240 C310 215 300 185 270 200 C275 220 280 230 285 240 Z" fill="#16A34A"/>
+                                    <circle cx="62" cy="260" r="6" fill="#D97706"/>
+                                    <circle cx="278" cy="256" r="5" fill="#DC2626"/>
+
+                                    <!-- Clear Food-Grade Cup Body -->
+                                    <path d="M84 95 L104 275 C105 284 112 290 121 290 L219 290 C228 290 235 284 236 275 L256 95 Z" fill="#FFFDF9" stroke="#E2E8F0" stroke-width="2.5"/>
+                                    
+                                    <!-- Visible Golden-Brown Shredded Tongkol Floss (Top & Bottom Window) -->
+                                    <path d="M88 112 L252 112 L247 160 L93 160 Z" fill="#D97706"/>
+                                    <path d="M100 242 L240 242 L235 276 C234 282 229 287 222 287 L118 287 C111 287 106 282 105 276 Z" fill="#B45309"/>
+                                    
+                                    <!-- Realistic Floss Fiber Texture -->
+                                    <path d="M98 124 Q120 116 142 126 T190 121 T238 127" stroke="#FCD34D" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                    <path d="M95 138 Q128 146 162 135 T235 141" stroke="#92400E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                                    <path d="M108 256 Q140 249 172 258 T228 253" stroke="#F59E0B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+                                    <!-- Premium Navy & Gold Wrap Label -->
+                                    <path d="M92 148 L248 148 L239 246 L101 246 Z" fill="#0A2540"/>
+                                    <path d="M92 148 L248 148 L247 156 L93 156 Z" fill="#F59E0B"/>
+                                    <path d="M101 238 L239 238 L239 246 L101 246 Z" fill="#F59E0B"/>
+
+                                    <!-- Brand Emblem on Label -->
+                                    <circle cx="170" cy="176" r="14" fill="#164B7E" stroke="#F59E0B" stroke-width="1.5"/>
+                                    <path d="M161 176 C165 170 174 170 179 176 C174 182 165 182 161 176 Z" fill="#FCD34D"/>
+                                    <polygon points="178,176 183,172 183,180" fill="#FCD34D"/>
+
+                                    <!-- Label Typography -->
+                                    <text x="170" y="203" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="13.5" letter-spacing="0.6">ABON IKAN BIRU</text>
+                                    <text x="170" y="217" text-anchor="middle" fill="#FCD34D" font-family="sans-serif" font-weight="800" font-size="11.5" letter-spacing="2.2">NUSANTARA</text>
+                                    <text x="170" y="230" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-weight="600" font-size="7.5">100% IKAN TONGKOL • BEBAS PENGAWET</text>
+
+                                    <!-- Airtight Re-closable Lid -->
+                                    <rect x="74" y="74" width="192" height="17" rx="7" fill="#0F4C81" stroke="#051526" stroke-width="1.5"/>
+                                    <rect x="79" y="91" width="182" height="7" rx="2.5" fill="#F59E0B"/>
+                                    <line x1="86" y1="80" x2="254" y2="80" stroke="#7DD3FC" stroke-width="1.5" opacity="0.55"/>
+                                </svg>
+                            </div>
+
+                            <!-- Bottom Spec Pill -->
+                            <div class="bg-navy-950/80 rounded-2xl p-4 border border-white/15 flex items-center justify-between gap-4">
+                                <div>
+                                    <span class="text-[11px] uppercase tracking-wider text-amber-400 font-bold block">Tersedia 2 Varian Autentik</span>
+                                    <span class="text-sm font-bold text-white">Original Gurih & Pedas Rempah</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-[11px] text-slate-300 block">Mulai dari</span>
+                                    <span class="text-lg font-extrabold text-amber-400">Rp 25.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY SELLING POINTS (USP SECTION) -->
+    <section id="keunggulan" class="py-20 lg:py-28 bg-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-navy-100 text-navy-900 text-xs font-extrabold uppercase tracking-wider mb-3">
+                    Standar Kualitas Premium
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mb-4">
+                    Mengapa Keluarga Memilih Abon Ikan Biru Nusantara?
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Kami menghadirkan kelezatan hasil laut Nusantara dalam kemasan modern yang sehat, praktis, dan tahan lama secara alami.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Card 1 -->
+                <div class="reveal bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl border border-slate-200/70 transition-all duration-300 hover:-translate-y-1.5 group">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">100% Alami Tanpa Pengawet</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Menggunakan fillet ikan tongkol segar pilihan dan rempah-rempah asli Nusantara <strong>tanpa pengawet sintetis maupun pewarna buatan</strong>. Aman untuk konsumsi harian seluruh keluarga.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="reveal bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl border border-slate-200/70 transition-all duration-300 hover:-translate-y-1.5 group" style="transition-delay: 80ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Awet Alami Hingga 1,5 Tahun</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Berkat teknik <em>slow cooking</em> & penyangraian bertahap yang mereduksi kadar air secara maksimal, produk teruji bertahan <strong>6 bulan di suhu ruang</strong> dan <strong>18 bulan di dalam kulkas</strong>.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="reveal bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl border border-slate-200/70 transition-all duration-300 hover:-translate-y-1.5 group" style="transition-delay: 160ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-50 text-sky-700 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Kaya Protein & Omega-3</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Ikan tongkol (<em>Euthynnus affinis</em>) merupakan sumber <strong>protein alami tinggi dan asam lemak esensial Omega-3</strong> yang mendukung tumbuh kembang anak dan vitalitas orang dewasa.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="reveal bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl border border-slate-200/70 transition-all duration-300 hover:-translate-y-1.5 group" style="transition-delay: 240ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-navy-50 text-navy-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">Kemasan Cup Higienis 100g</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Dikemas dalam cup food-grade kokoh yang rapat, anti-tumpah, dan mudah ditutup kembali (<em>re-closable</em>). Sangat praktis untuk bekal perjalanan, sekolah, maupun oleh-oleh khas Nusantara.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATALOG: VARIAN SATUAN & PAKET BUNDLING HEMAT -->
+    <section id="katalog" class="py-20 lg:py-28 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-amber-100 text-amber-700 text-xs font-extrabold uppercase tracking-wider mb-3">
+                    Katalog Produk & Paket Bundling
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mb-4">
+                    Pilih Varian Rasa atau Paket Hemat Keluarga
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Klik tombol <strong>“+ Tambah ke Keranjang”</strong> pada varian satuan maupun paket bundling favorit Anda untuk menghitung total pesanan secara otomatis.
+                </p>
+            </div>
+
+            <!-- Grid Produk Satuan (2 Kolom) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14">
+                
+                <!-- Produk 1: Original Gurih -->
+                <div class="reveal bg-sand rounded-[2rem] p-6 sm:p-8 border border-slate-200/90 hover:border-navy-700/40 shadow-sm hover:shadow-lg transition-all flex flex-col sm:flex-row gap-6 items-center">
+                    <div class="w-36 h-36 sm:w-40 sm:h-40 rounded-3xl bg-navy-900 flex-shrink-0 flex flex-col items-center justify-center text-white p-4 relative shadow-md">
+                        <span class="text-[10px] font-extrabold uppercase tracking-widest bg-white/15 px-3 py-1 rounded-full mb-2 text-amber-300">100g Cup</span>
+                        <svg class="w-14 h-14 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/>
+                            <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/>
+                        </svg>
+                        <span class="text-xs font-extrabold tracking-wider mt-2">ORIGINAL</span>
+                    </div>
+
+                    <div class="flex-1 text-center sm:text-left">
+                        <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-2">
+                            <span class="px-3 py-0.5 rounded-full bg-navy-100 text-navy-900 text-xs font-bold">Favorit Anak & Keluarga</span>
+                            <span class="text-xs font-semibold text-slate-500">• Netto 100g</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy-900 mb-2">Varian Original Gurih</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Serat lembut fillet ikan tongkol segar berpadu dengan gurihnya santan murni, ketumbar, bawang merah, dan lengkuas. Renyah, wangi rempah, dan tidak pedas.
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-200">
+                            <div>
+                                <span class="text-xs text-slate-500 block">Harga Satuan</span>
+                                <span class="text-2xl font-extrabold text-navy-900">Rp 25.000</span>
+                            </div>
+                            <button type="button" onclick="addToCart('orig', 'Original Gurih (100g)', 25000)" class="w-full sm:w-auto px-6 py-3 rounded-2xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm shadow-sm transition-all flex items-center justify-center gap-2">
+                                <span>+ Tambah ke Keranjang</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 2: Pedas Rempah Nusantara -->
+                <div class="reveal bg-sand rounded-[2rem] p-6 sm:p-8 border border-slate-200/90 hover:border-amber-500/50 shadow-sm hover:shadow-lg transition-all flex flex-col sm:flex-row gap-6 items-center">
+                    <div class="w-36 h-36 sm:w-40 sm:h-40 rounded-3xl gold-gradient flex-shrink-0 flex flex-col items-center justify-center text-navy-950 p-4 relative shadow-md">
+                        <span class="text-[10px] font-extrabold uppercase tracking-widest bg-navy-950/15 px-3 py-1 rounded-full mb-2 text-navy-950">100g Cup</span>
+                        <svg class="w-14 h-14 text-navy-950" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M12 2c.5 3.5-2 5.5-2 8.5a4 4 0 0 0 8 0c0-2.5-1.5-4.5-2-6.5-.5 1.5-1.5 2.5-2.5 2.5C12.5 6.5 12 4.5 12 2Z"/>
+                            <path d="M8.5 14.5A5.5 5.5 0 0 0 14 20a5.5 5.5 0 0 0 5.5-5.5"/>
+                        </svg>
+                        <span class="text-xs font-extrabold tracking-wider mt-2">PEDAS REMPAH</span>
+                    </div>
+
+                    <div class="flex-1 text-center sm:text-left">
+                        <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-2">
+                            <span class="px-3 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Best Seller Pencinta Pedas</span>
+                            <span class="text-xs font-semibold text-slate-500">• Netto 100g</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy-900 mb-2">Pedas Rempah Nusantara</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Racikan cabai merah pilihan dengan aroma daun jeruk purut, serai, dan bumbu rempah khas Nusantara. Pedas nikmat yang membangkitkan selera makan bersama nasi hangat.
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-200">
+                            <div>
+                                <span class="text-xs text-slate-500 block">Harga Satuan</span>
+                                <span class="text-2xl font-extrabold text-navy-900">Rp 25.000</span>
+                            </div>
+                            <button type="button" onclick="addToCart('pedas', 'Pedas Rempah Nusantara (100g)', 25000)" class="w-full sm:w-auto px-6 py-3 rounded-2xl gold-gradient hover:opacity-95 text-navy-950 font-extrabold text-sm shadow-sm transition-all flex items-center justify-center gap-2">
+                                <span>+ Tambah ke Keranjang</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Paket Bundling Hemat Banner Cards -->
+            <div class="reveal">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="font-serif text-2xl font-bold text-navy-900">Paket Bundling Spesial (Lebih Hemat!)</h3>
+                    <span class="hidden sm:inline-block text-xs font-bold text-amber-700 bg-amber-100 px-3 py-1 rounded-full">Cocok untuk Stok Rumah & Oleh-Oleh</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                    <!-- Bundle 1: Paket Duo Rasa -->
+                    <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-8 border border-navy-700 relative overflow-hidden flex flex-col justify-between shadow-lg">
+                        <div class="absolute top-0 right-0 bg-amber-500 text-navy-950 text-xs font-extrabold px-4 py-1.5 rounded-bl-2xl">
+                            HEMAT Rp 2.000
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">2 Cup × 100 Gram</span>
+                            <h4 class="text-2xl font-bold mt-1 mb-2">Paket Duo Rasa Nusantara</h4>
+                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                                Nikmati kedua varian sekaligus dalam satu paket hemat: <strong>1 Cup Original Gurih + 1 Cup Pedas Rempah Nusantara</strong>. Ideal untuk mencicipi keduanya.
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-white/15">
+                            <div>
+                                <span class="text-xs text-slate-400 line-through block">Rp 50.000</span>
+                                <span class="text-2xl font-extrabold text-amber-400">Rp 48.000</span>
+                            </div>
+                            <button type="button" onclick="addToCart('duo', 'Paket Duo Rasa (1 Original + 1 Pedas)', 48000)" class="px-6 py-3 rounded-2xl bg-white hover:bg-amber-50 text-navy-950 font-extrabold text-sm transition-all">
+                                + Pilih Paket Duo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bundle 2: Paket Keluarga 4 Cup -->
+                    <div class="bg-gradient-to-br from-navy-900 via-navy-800 to-navy-950 text-white rounded-3xl p-6 sm:p-8 border-2 border-amber-400/60 relative overflow-hidden flex flex-col justify-between shadow-xl">
+                        <div class="absolute top-0 right-0 gold-gradient text-navy-950 text-xs font-extrabold px-4 py-1.5 rounded-bl-2xl">
+                            PALING LARIS • HEMAT Rp 5.000
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">4 Cup × 100 Gram (Total 400g)</span>
+                            <h4 class="text-2xl font-bold mt-1 mb-2">Paket Keluarga & Oleh-Oleh</h4>
+                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                                Stok lauk praktis sekeluarga atau bingkisan buah tangan khas Nusantara: <strong>2 Cup Original Gurih + 2 Cup Pedas Rempah Nusantara</strong>.
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-white/15">
+                            <div>
+                                <span class="text-xs text-slate-400 line-through block">Rp 100.000</span>
+                                <span class="text-2xl font-extrabold text-amber-400">Rp 95.000</span>
+                            </div>
+                            <button type="button" onclick="addToCart('keluarga', 'Paket Keluarga 4 Cup (2 Ori + 2 Pedas)', 95000)" class="px-6 py-3 rounded-2xl gold-gradient hover:opacity-95 text-navy-950 font-extrabold text-sm shadow-md transition-all">
+                                + Pilih Paket Keluarga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERACTIVE STORAGE & NUTRITION TABS -->
+    <section id="nutrisi" class="py-20 lg:py-28 bg-sand">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-navy-100 text-navy-900 text-xs font-extrabold uppercase tracking-wider mb-3">
+                    Edukasi Pangan & Daya Simpan
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mb-4">
+                    Teruji Tahan Lama Tanpa Bahan Pengawet
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Pelajari bagaimana kombinasi bahan baku ikan tongkol pilihan dan metode pengolahan alami menjaga kesegaran serta kandungan gizi produk kami.
+                </p>
+            </div>
+
+            <!-- Interactive Tab Switcher -->
+            <div class="flex justify-center mb-10 reveal">
+                <div class="inline-flex p-1.5 rounded-2xl bg-white border border-slate-200 shadow-xs">
+                    <button type="button" id="tab-btn-storage" onclick="switchInfoTab('storage')" class="px-5 sm:px-7 py-3 rounded-xl text-sm font-extrabold bg-navy-900 text-white transition-all">
+                        Uji Daya Simpan Alami
+                    </button>
+                    <button type="button" id="tab-btn-nutrition" onclick="switchInfoTab('nutrition')" class="px-5 sm:px-7 py-3 rounded-xl text-sm font-bold text-slate-600 hover:text-navy-900 transition-all">
+                        Kandungan Gizi & Manfaat
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab Content 1: Storage Comparison -->
+            <div id="tab-content-storage" class="reveal bg-white rounded-[2rem] p-6 sm:p-10 shadow-sm border border-slate-200/80">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-5">
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
+                            Reduksi Kadar Air Maksimal untuk Keawetan Alami
+                        </h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            Sebagian besar produk pangan awet di pasaran mengandalkan pengawet sintetis. <strong>ABON IKAN BIRU NUSANTARA</strong> membuktikan bahwa keawetan ekstra panjang dapat dicapai 100% secara alami melalui pemasakan lambat (<em>slow cooking</em>) dan penyangraian bertahap hingga kadar air benar-benar minimal.
+                        </p>
+                        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200/80 text-xs sm:text-sm text-amber-900 font-medium">
+                            💡 <strong>Tips Penyimpanan:</strong> Setelah segel cup dibuka, tutup kembali dengan rapat dan gunakan sendok kering agar kerenyahan abon tetap terjaga optimal.
+                        </div>
+                    </div>
+
+                    <div class="space-y-5">
+                        <!-- Bar 1: Suhu Ruang -->
+                        <div class="p-5 rounded-2xl bg-sand border border-slate-200">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-bold text-navy-900 text-base">Suhu Ruang (Luar Kulkas)</span>
+                                <span class="px-3 py-1 rounded-full bg-navy-900 text-amber-400 font-extrabold text-sm">Hingga 6 Bulan</span>
+                            </div>
+                            <div class="w-full h-3.5 bg-slate-200 rounded-full overflow-hidden mb-2">
+                                <div class="h-full bg-navy-800 rounded-full" style="width: 45%;"></div>
+                            </div>
+                            <p class="text-xs text-slate-500">Ideal disimpan di meja makan, lemari dapur, tas kerja, maupun dibawa bepergian jauh.</p>
+                        </div>
+
+                        <!-- Bar 2: Dalam Kulkas -->
+                        <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-bold text-navy-900 text-base">Penyimpanan Kulkas / Pendingin</span>
+                                <span class="px-3 py-1 rounded-full gold-gradient text-navy-950 font-extrabold text-sm">Hingga 1,5 Tahun (18 Bulan)</span>
+                            </div>
+                            <div class="w-full h-3.5 bg-amber-200/70 rounded-full overflow-hidden mb-2">
+                                <div class="h-full gold-gradient rounded-full" style="width: 100%;"></div>
+                            </div>
+                            <p class="text-xs text-slate-600">Pilihan terbaik untuk stok lauk jangka panjang keluarga di rumah tanpa khawatir basi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content 2: Nutrition & Benefits -->
+            <div id="tab-content-nutrition" class="hidden bg-white rounded-[2rem] p-6 sm:p-10 shadow-sm border border-slate-200/80">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-6 rounded-2xl bg-navy-50 border border-navy-100">
+                        <span class="inline-block text-2xl mb-3">🐟</span>
+                        <h4 class="font-bold text-navy-900 text-lg mb-2">Tinggi Protein Hewani</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Fillet ikan tongkol segar kaya akan protein berkualitas tinggi yang berperan penting dalam pembentukan massa otot, regenerasi sel, dan menjaga daya tahan tubuh.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-amber-50 border border-amber-100">
+                        <span class="inline-block text-2xl mb-3">🧠</span>
+                        <h4 class="font-bold text-navy-900 text-lg mb-2">Kaya Asam Lemak Omega-3</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Mengandung asam lemak esensial Omega-3 alami dari ikan laut yang mendukung perkembangan kecerdasan otak anak-anak serta menjaga kesehatan jantung orang dewasa.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-emerald-50 border border-emerald-100">
+                        <span class="inline-block text-2xl mb-3">🌿</span>
+                        <h4 class="font-bold text-navy-900 text-lg mb-2">Antioksidan Rempah Alami</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Bumbu rempah autentik Nusantara seperti lengkuas, serai, ketumbar, bawang, dan daun jeruk memberikan aroma wangi alami sekaligus antioksidan yang menyehatkan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CRAFTSMANSHIP / PROSES PEMBUATAN ALAMI -->
+    <section id="proses" class="py-20 lg:py-28 bg-navy-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 text-amber-400 text-xs font-extrabold uppercase tracking-wider mb-3">
+                    Dapur Higienis & Proses Otentik
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4">
+                    4 Tahap Pengolahan Alami Tanpa Bahan Kimia
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg">
+                    Setiap cup Abon Ikan Biru Nusantara diolah dengan ketelitian tinggi untuk mengunci cita rasa laut yang gurih sekaligus menjaga mutu gizi ikan tongkol.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Step 1 -->
+                <div class="reveal bg-white/5 border border-white/15 rounded-3xl p-7 backdrop-blur-xs">
+                    <div class="w-12 h-12 rounded-2xl gold-gradient text-navy-950 font-extrabold text-lg flex items-center justify-center mb-5 shadow-md">
+                        01
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Seleksi Fillet Ikan Tongkol Segar</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Hanya menggunakan daging fillet ikan tongkol segar pilihan (bebas duri & kulit) yang dipadukan dengan bumbu rempah kualitas terbaik.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="reveal bg-white/5 border border-white/15 rounded-3xl p-7 backdrop-blur-xs" style="transition-delay: 80ms;">
+                    <div class="w-12 h-12 rounded-2xl gold-gradient text-navy-950 font-extrabold text-lg flex items-center justify-center mb-5 shadow-md">
+                        02
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Pengukusan & Penyuiran Serat Halus</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Daging ikan dikukus pada suhu terkontrol agar nutrisi protein dan Omega-3 tetap terjaga, lalu disuwir menjadi serat-serat lembut yang mudah dinikmati.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="reveal bg-white/5 border border-white/15 rounded-3xl p-7 backdrop-blur-xs" style="transition-delay: 160ms;">
+                    <div class="w-12 h-12 rounded-2xl gold-gradient text-navy-950 font-extrabold text-lg flex items-center justify-center mb-5 shadow-md">
+                        03
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Slow Cooking & Sangrai Bertahap</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Pemasakan dan penyangraian perlahan berdurasi lama bersama rempah Nusantara untuk mereduksi kadar air secara maksimal tanpa pengawet.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="reveal bg-white/5 border border-white/15 rounded-3xl p-7 backdrop-blur-xs" style="transition-delay: 240ms;">
+                    <div class="w-12 h-12 rounded-2xl gold-gradient text-navy-950 font-extrabold text-lg flex items-center justify-center mb-5 shadow-md">
+                        04
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Penirisan & Segel Cup Higienis 100g</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Penirisan minyak secara terkontrol hingga kering renyah, ditimbang presisi 100 gram ke dalam kemasan cup kokoh, lalu disegel rapat.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS & FAQ SECTION -->
+    <section id="testimoni" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Testimonials Grid -->
+            <div class="mb-20 reveal">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold uppercase tracking-wider mb-3">
+                        Ulasan Pelanggan Kami
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+                        Apa Kata Mereka yang Sudah Mencoba?
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Review 1 -->
+                    <div class="bg-sand rounded-3xl p-7 border border-slate-200/80">
+                        <div class="flex text-amber-400 mb-3 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-5">
+                            “Anak-anak di rumah suka banget sama varian Original Gurih. Seratnya halus, nggak amis sama sekali, dan yang paling bikin tenang karena 100% bebas pengawet!”
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-navy-900 text-amber-400 font-bold flex items-center justify-center text-sm">RA</div>
+                            <div>
+                                <p class="text-sm font-bold text-navy-900">Ibu Rahmawati</p>
+                                <p class="text-xs text-slate-500">Ibu Rumah Tangga • Banda Aceh</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="bg-sand rounded-3xl p-7 border border-slate-200/80">
+                        <div class="flex text-amber-400 mb-3 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-5">
+                            “Kemasan cup-nya praktis banget buat dibawa traveling dan stok lauk di kantor. Varian Pedas Rempahnya nendang, tinggal tabur di atas nasi hangat langsung nikmat.”
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-navy-900 text-amber-400 font-bold flex items-center justify-center text-sm">MF</div>
+                            <div>
+                                <p class="text-sm font-bold text-navy-900">M. Farhan</p>
+                                <p class="text-xs text-slate-500">Karyawan Swasta • Medan</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="bg-sand rounded-3xl p-7 border border-slate-200/80">
+                        <div class="flex text-amber-400 mb-3 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-5">
+                            “Pesan Paket Keluarga 4 Cup buat stok di kulkas. Sudah 3 bulan lebih teksturnya masih kering renyah dan wangi rempah khas Nusantara. Pasti repeat order!”
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-navy-900 text-amber-400 font-bold flex items-center justify-center text-sm">SN</div>
+                            <div>
+                                <p class="text-sm font-bold text-navy-900">Siti Nurbaya</p>
+                                <p class="text-xs text-slate-500">Pelanggan Setia • Lhokseumawe</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="max-w-3xl mx-auto reveal">
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 text-center mb-8">
+                    Pertanyaan yang Sering Diajukan (FAQ)
+                </h3>
+
+                <div class="space-y-4">
+                    <div class="border border-slate-200 rounded-2xl overflow-hidden bg-sand/60">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-navy-900 hover:bg-navy-50/60 transition-colors">
+                            <span>Bagaimana abon ini bisa bertahan hingga 6 bulan di suhu ruang & 18 bulan di kulkas tanpa pengawet?</span>
+                            <svg class="faq-icon w-5 h-5 text-amber-600 flex-shrink-0 transition-transform duration-300 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="faq-content px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Keawetan alami dicapai melalui proses <strong>slow cooking dan penyangraian bertahap berdurasi lama</strong> yang menurunkan kadar air produk secara maksimal, diikuti penirisan minyak yang terkontrol. Tanpa kelembapan berlebih, abon tetap kering, renyah, dan awet secara alami tanpa tambahan bahan kimia pengawet apa pun.
+                        </div>
+                    </div>
+
+                    <div class="border border-slate-200 rounded-2xl overflow-hidden bg-sand/60">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-navy-900 hover:bg-navy-50/60 transition-colors">
+                            <span>Apakah Abon Ikan Biru Nusantara memiliki aroma amis ikan?</span>
+                            <svg class="faq-icon w-5 h-5 text-amber-600 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Tidak sama sekali. Kami menggunakan fillet ikan tongkol segar pilihan yang dibersihkan secara higienis lalu dikukus dan dimasak bersama rempah aromatik Nusantara (daun jeruk, serai, lengkuas, ketumbar, dan bawang). Aromanya wangi rempah dan rasanya gurih bersih.
+                        </div>
+                    </div>
+
+                    <div class="border border-slate-200 rounded-2xl overflow-hidden bg-sand/60">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-navy-900 hover:bg-navy-50/60 transition-colors">
+                            <span>Bagaimana cara pemesanan dan pengiriman ke luar kota?</span>
+                            <svg class="faq-icon w-5 h-5 text-amber-600 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Anda dapat memilih varian atau paket bundling di halaman ini, membuka <strong>Keranjang Pesanan</strong>, lalu menekan tombol <strong>“Pesan via WhatsApp”</strong>. Kemasan cup plastik food-grade kami sangat kokoh dan tersegel rapat sehingga aman dikirim ke seluruh wilayah Indonesia.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 text-slate-300 pt-16 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <!-- Brand Story -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-navy-800 border border-amber-400/30 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/>
+                                <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/>
+                            </svg>
+                        </div>
+                        <span class="font-extrabold text-white tracking-wide">ABON IKAN BIRU NUSANTARA</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Produsen olahan abon ikan tongkol premium dengan rempah khas Nusantara. Menghadirkan solusi lauk praktis tinggi protein dan Omega-3 yang 100% bebas pengawet sintetis dalam kemasan cup higienis.
+                    </p>
+                    <p class="font-serif italic text-sm text-amber-400">
+                        “Cita Rasa Laut Nusantara, Alami dan Nutrisi Setiap Saat”
+                    </p>
+                </div>
+
+                <!-- Menu Links -->
+                <div class="md:col-span-3">
+                    <h4 class="text-white font-bold mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#keunggulan" class="hover:text-amber-400 transition-colors">Keunggulan Produk</a></li>
+                        <li><a href="#katalog" class="hover:text-amber-400 transition-colors">Varian & Paket Bundling</a></li>
+                        <li><a href="#nutrisi" class="hover:text-amber-400 transition-colors">Daya Simpan & Nutrisi</a></li>
+                        <li><a href="#proses" class="hover:text-amber-400 transition-colors">Proses Pengolahan Alami</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social & Direct Contact -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="text-white font-bold">Hubungi & Ikuti Kami</h4>
+                    <p class="text-sm text-slate-400">
+                        Dapatkan info promo terbaru, stok harian, dan pemesanan grosir/oleh-oleh melalui kanal resmi kami:
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://instagram.com/Zakia_asny_" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-amber-500 hover:text-navy-950 text-white text-xs font-bold transition-all">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                            <span>@Zakia_asny_</span>
+                        </a>
+                        <a href="https://wa.me/6283853292813?text=Halo%20Admin%20ABON%20IKAN%20BIRU%20NUSANTARA,%20saya%20ingin%20bertanya%20atau%20memesan%20produk." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-all">
+                            <span>WA: 0838-5329-2813</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 ABON IKAN BIRU NUSANTARA. Seluruh Hak Cipta Dilindungi.</p>
+                <p>100% Ikan Tongkol Segar • Kemasan Cup 100g • Tanpa Pengawet</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SLIDE-OVER CART DRAWER & CHECKOUT GENERATOR -->
+    <div id="cart-backdrop" onclick="toggleCartDrawer(false)" class="fixed inset-0 z-50 bg-navy-950/70 backdrop-blur-xs hidden transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Drawer Header -->
+        <div class="px-6 py-5 bg-navy-900 text-white flex items-center justify-between">
+            <div>
+                <h3 class="text-lg font-extrabold">Keranjang & Pemesanan</h3>
+                <p class="text-xs text-amber-300">Atur jumlah cup & kirim pesanan langsung</p>
+            </div>
+            <button type="button" onclick="toggleCartDrawer(false)" aria-label="Tutup Keranjang" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold">
+                ✕
+            </button>
+        </div>
+
+        <!-- Drawer Body (Scrollable Items + Form) -->
+        <div class="flex-1 overflow-y-auto p-6 space-y-6">
+            <!-- Cart Items List -->
+            <div>
+                <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-3">Item Dipilih</h4>
+                <div id="drawer-cart-items" class="space-y-3">
+                    <!-- Rendered dynamically via JS -->
+                </div>
+            </div>
+
+            <!-- Customer Details Form -->
+            <div class="pt-4 border-t border-slate-200 space-y-3.5">
+                <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Data Pengiriman</h4>
+                <div>
+                    <label for="order-name" class="block text-xs font-bold text-navy-900 mb-1">Nama Lengkap Pemesan</label>
+                    <input type="text" id="order-name" placeholder="Masukkan nama Anda..." class="w-full px-4 py-2.5 rounded-xl bg-sand border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-navy-900">
+                </div>
+                <div>
+                    <label for="order-address" class="block text-xs font-bold text-navy-900 mb-1">Alamat Lengkap / Kota Tujuan</label>
+                    <textarea id="order-address" rows="2" placeholder="Contoh: Jl. Merdeka No. 12, Lhokseumawe..." class="w-full px-4 py-2.5 rounded-xl bg-sand border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-navy-900"></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- Drawer Footer (Total & Actions) -->
+        <div class="p-6 bg-sand border-t border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-slate-600">Total Pembayaran</span>
+                <span id="drawer-total-price" class="text-2xl font-extrabold text-navy-900">Rp 25.000</span>
+            </div>
+
+            <button type="button" onclick="checkoutWhatsApp()" class="w-full py-3.5 px-5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm sm:text-base shadow-lg transition-all flex items-center justify-center gap-2.5">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                <span>Kirim Pesanan via WhatsApp</span>
+    <!-- FLOATING WHATSAPP QUICK BUTTON -->
+    <a href="https://wa.me/6283853292813?text=Halo%20Admin%20ABON%20IKAN%20BIRU%20NUSANTARA,%20saya%20ingin%20memesan%20Abon%20Ikan%20Tongkol." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp 083853292813" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow-2xl border-2 border-white transition-transform hover:scale-105">
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+        <span class="hidden sm:inline">Chat WA: 0838-5329-2813</span>
+    </a>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-navy-900 text-white px-5 py-3 rounded-2xl shadow-2xl border border-amber-400/40 flex items-center gap-2.5 text-xs sm:text-sm font-bold whitespace-nowrap">
+        <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+        <span id="toast-text">Item ditambahkan ke keranjang</span>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // State keranjang belanja (default 1 cup Original Gurih)
+        let cartItems = [
+            { id: 'orig', name: 'Original Gurih (100g)', price: 25000, qty: 1 }
+        ];
+
+        function formatIDR(amount) {
+            return 'Rp ' + amount.toLocaleString('id-ID');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 2800);
+        }
+
+        function toggleCartDrawer(open) {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-backdrop');
+            if (open) {
+                backdrop.classList.remove('hidden');
+                setTimeout(() => drawer.classList.remove('translate-x-full'), 10);
+            } else {
+                drawer.classList.add('translate-x-full');
+                setTimeout(() => backdrop.classList.add('hidden'), 280);
+            }
+        }
+
+        function addToCart(id, name, price) {
+            const existing = cartItems.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cartItems.push({ id, name, price, qty: 1 });
+            }
+            renderCartUI();
+            showToast(`+1 ${name} ditambahkan!`);
+            toggleCartDrawer(true);
+        }
+
+        function changeItemQty(id, delta) {
+            const index = cartItems.findIndex(item => item.id === id);
+            if (index === -1) return;
+            cartItems[index].qty += delta;
+            if (cartItems[index].qty <= 0) {
+                cartItems.splice(index, 1);
+            }
+            renderCartUI();
+        }
+
+        function renderCartUI() {
+            const container = document.getElementById('drawer-cart-items');
+            const badge = document.getElementById('header-cart-count');
+            const totalEl = document.getElementById('drawer-total-price');
+
+            const totalQty = cartItems.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cartItems.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalQty;
+            totalEl.textContent = formatIDR(totalPrice);
+
+            if (cartItems.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 px-4 rounded-2xl bg-sand border border-dashed border-slate-300">
+                        <p class="text-sm font-semibold text-slate-500">Keranjang Anda masih kosong.</p>
+                        <p class="text-xs text-slate-400 mt-1">Pilih varian rasa atau paket bundling di katalog produk.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cartItems.map(item => `
+                <div class="p-3.5 rounded-2xl bg-sand border border-slate-200/80 flex items-center justify-between gap-3">
+                    <div class="flex-1 min-w-0">
+                        <p class="text-sm font-bold text-navy-900 truncate">${item.name}</p>
+                        <p class="text-xs font-semibold text-amber-700">${formatIDR(item.price)} / paket</p>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white px-2.5 py-1 rounded-xl border border-slate-200">
+                        <button type="button" onclick="changeItemQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-navy-900 font-extrabold text-sm flex items-center justify-center">−</button>
+                        <span class="w-6 text-center text-xs font-extrabold text-navy-900">${item.qty}</span>
+                        <button type="button" onclick="changeItemQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-navy-900 hover:bg-navy-800 text-white font-extrabold text-sm flex items-center justify-center">+</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function generateFormattedOrder() {
+            const name = document.getElementById('order-name').value.trim() || 'Pelanggan';
+            const address = document.getElementById('order-address').value.trim() || '-';
+            const totalPrice = cartItems.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            const itemLines = cartItems.map(item => 
+                `• ${item.name} × ${item.qty} = ${formatIDR(item.price * item.qty)}`
+            ).join('\n');
+
+            return `Halo Admin *ABON IKAN BIRU NUSANTARA*,\nSaya ingin melakukan pemesanan produk:\n\n` +
+                   `*Detail Pesanan:*\n${itemLines}\n\n` +
+                   `*Total Pembayaran:* ${formatIDR(totalPrice)}\n` +
+                   `*Nama Pemesan:* ${name}\n` +
+                   `*Alamat Pengiriman:* ${address}\n\n` +
+                   `Mohon konfirmasi ketersediaan stok dan ongkos kirimnya. Terima kasih!`;
+        }
+
+        function checkoutWhatsApp() {
+            if (cartItems.length === 0) {
+                showToast('Keranjang masih kosong! Pilih produk terlebih dahulu.');
+                return;
+            }
+            const text = encodeURIComponent(generateFormattedOrder());
+            window.open(`https://wa.me/6283853292813?text=${text}`, '_blank');
+        }
+
+        function copyReceipt() {
+            if (cartItems.length === 0) {
+                showToast('Keranjang masih kosong! Pilih produk terlebih dahulu.');
+                return;
+            }
+            const text = generateFormattedOrder();
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Format pesanan berhasil disalin ke clipboard!');
+            } catch (e) {
+                showToast('Gagal menyalin format pesanan.');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Switcher Tab Daya Simpan & Nutrisi
+        function switchInfoTab(tab) {
+            const btnStorage = document.getElementById('tab-btn-storage');
+            const btnNutrition = document.getElementById('tab-btn-nutrition');
+            const contentStorage = document.getElementById('tab-content-storage');
+            const contentNutrition = document.getElementById('tab-content-nutrition');
+
+            if (tab === 'storage') {
+                btnStorage.className = 'px-5 sm:px-7 py-3 rounded-xl text-sm font-extrabold bg-navy-900 text-white transition-all';
+                btnNutrition.className = 'px-5 sm:px-7 py-3 rounded-xl text-sm font-bold text-slate-600 hover:text-navy-900 transition-all';
+                contentStorage.classList.remove('hidden');
+                contentNutrition.classList.add('hidden');
+            } else {
+                btnNutrition.className = 'px-5 sm:px-7 py-3 rounded-xl text-sm font-extrabold bg-navy-900 text-white transition-all';
+                btnStorage.className = 'px-5 sm:px-7 py-3 rounded-xl text-sm font-bold text-slate-600 hover:text-navy-900 transition-all';
+                contentNutrition.classList.remove('hidden');
+                contentStorage.classList.add('hidden');
+            }
+        }
+
+        // FAQ Accordion
+        function toggleFaq(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('.faq-icon');
+            const isHidden = content.classList.contains('hidden');
+
+            document.querySelectorAll('.faq-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.faq-icon').forEach(ic => ic.classList.remove('rotate-180'));
+
+            if (isHidden) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        // Mobile Navigation Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        document.querySelectorAll('#mobile-menu a').forEach(a => {
+            a.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Scroll Reveal Animation
+        function checkReveal() {
+            const elements = document.querySelectorAll('.reveal');
+            const triggerBottom = window.innerHeight - 50;
+            elements.forEach(el => {
+                if (el.getBoundingClientRect().top < triggerBottom) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkReveal);
+        window.addEventListener('load', () => {
+            renderCartUI();
+            checkReveal();
+        });
+    </script>
+</body>
+</html>
